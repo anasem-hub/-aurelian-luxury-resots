@@ -1,0 +1,1 @@
+export { default, useLenis } from "./LenisScroll";
